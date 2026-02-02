@@ -13,3 +13,5 @@ Version 0.1.0 will include code to recreate the published (and exploratory) expe
  5. **Sequential inference**: sequential inference is when you learn a posterior, and use that posterior to sample more relevant training data for a subsequent round of training.
 
 Version 0.1.0 should support parameter inference of large scale hierarchical models with functional observations.
+
+This is a working page which we will update with more context as needed
